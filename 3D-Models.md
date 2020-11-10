@@ -17,3 +17,5 @@ Note: You can change the placement of the added shape by adding it to the x or y
 10. Under “Transform” - “Relations” - “Parent” 
 Note: You can change this relation to make the initial bond the parent. Review the LinkedIn Learning course to learn more about the parent-child relation. Keep in mind that changing which object as the "Parent" will affect the orientation of the model; I recommend playing around with which object gets to be the parent. 
 11. Change the color of the sphere and bond and scroll to “Viewport Display” 
+
+Before jumping into Blender, I recommend watching through the "Introduction to 3D" LinkedIn Learning because it introduces the parent-child relations and the functions that modeling systems have if you wanted to make a more advanced model. Also, I suggest playing around on the website "TinkerCad" ([TinkerCad Link](https://www.tinkercad.com/) This website is for beginners and allows you to play around with different shape without worrying about the advanced jargon. 
